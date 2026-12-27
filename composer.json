@@ -23,11 +23,6 @@
   "extra": {
     "liberu": {
       "name": "payment-contracts"
-    },
-    "laravel": {
-      "providers": [
-        "Liberu\\Payment\\Contracts\\PaymentContractsServiceProvider"
-      ]
     }
   },
   "require-dev": {

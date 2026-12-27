@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.4
 - The composer description says lifecycle states, not a state machine: the package ships an enum and no transition rules.
 - The package registers through the module manager only, not Laravel package discovery.
 - Tests run standalone and in CI.
